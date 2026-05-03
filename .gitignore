@@ -1,0 +1,34 @@
+# ── Private config (contains API keys) ──
+config.py
+
+# ── Downloaded music ──
+Music/
+*.mp3
+*.m4a
+*.webm
+*.part
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs ──
+*.log
